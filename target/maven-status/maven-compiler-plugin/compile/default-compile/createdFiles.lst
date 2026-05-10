@@ -1,0 +1,9 @@
+com\mycompany\memoryallocationjava\MemoryManager.class
+com\mycompany\memoryallocationjava\App.class
+com\mycompany\memoryallocationjava\SystemInfo.class
+module-info.class
+com\mycompany\memoryallocationjava\Process.class
+com\mycompany\memoryallocationjava\Segment.class
+com\mycompany\memoryallocationjava\App$MemoryItem.class
+com\mycompany\memoryallocationjava\MemoryAllocationJava.class
+com\mycompany\memoryallocationjava\Hole.class
